@@ -52,3 +52,15 @@ mess64 maciici
 * -nbc image -disk tmp.img
 * -harddisk1 mac7.chd
 * -cart romsimm_image.bin
+
+mess64 maciix
+* -ramsize 128m
+* -window
+* -resolution 1152x870
+* -nbc image -disk tmp.img
+* -cart romsimm_image.bin
+* -harddisk1 mac7.chd
+
+Use of 128mb is recommended on GLUE based machines because the decoder's banking isn't completely emulated, and 128mb works around the issue by fully populating what would be both ram banks.
+
+The maciix emulation implicitly adds a 4*8 nubus video card, which has a maximum res of 1152x870 at 8bpp.
